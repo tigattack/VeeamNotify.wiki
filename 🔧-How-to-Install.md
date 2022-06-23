@@ -12,7 +12,7 @@ Note: Options 1 and 2 will also optionally configure any supported Veeam jobs to
 
 ## Option 1
 
-📝 NOTE: Please inspect [Installer.ps1](Installer.ps1) prior to running to ensure safety. I already know it's safe, but you should verify the security and contents of any script from the internet you are not familiar with.
+📝 NOTE: Please inspect [Installer.ps1](/tigattack/VeeamNotify/blob/main/Installer.ps1) prior to running to ensure safety. I already know it's safe, but you should verify the security and contents of any script from the internet you are not familiar with.
 
 1. Launch PowerShell as Administrator on your Veeam server.
 2. Run the following command:
