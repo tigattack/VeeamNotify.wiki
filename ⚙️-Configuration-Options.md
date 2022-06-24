@@ -4,6 +4,11 @@ VeeamNotify will only attempt to send to a notification service if the webhook b
 
 To enable any of the notification services, simply enter your webhook and, if using any of the `mention` options, your user information.
 
+**Teams note:**  
+Teams requires a user's name to be specified as well as their ID (email).  
+If the `user_name` field for Teams is set to `Your Name` or is blank, VeeamNotify will use your email address, sans domain (e.g. if your email is `jsmith@example.com`, your username is `jsmith`).  
+If the `user_name` field is set to any other value, it will be used.
+
 # Example configuration
 
 __Do NOT copy/paste this example. It is invalid JSON and will not work.__
@@ -25,11 +30,11 @@ __Do NOT copy/paste this example. It is invalid JSON and will not work.__
             "user_name": "Your Name"        # Teams user name. Required only if any of the mention conditions are true.
         }
     },
-    "mentions": {           # Mention definitions. All options require user_id (and user_name if Teams) above.
+    "mentions": {           # Mention definitions. These options depend on the user_id (and user_name if Teams) values above.
         "on_failure": false,  # If true, you will be mentioned when a job finishes in a failed state. 
         "on_warning": false   # If true, you will be mentioned when a job finishes in a warning state.
     },
-    "notify": {             # Notify definitions.
+    "notifications": {      # Notification definitions. 
         "on_success": true,   # If true, a notification will be sent if the job finishes in a Successful state. 
         "on_failure": true,   # If true, a notification will be sent if the job finishes in a Failed state. 
         "on_warning": true    # If true, a notification will be sent if the job finishes in a Warning state.
