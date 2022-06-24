@@ -1,4 +1,10 @@
-An example configuration can be found below with highlighted comments.
+# Service setup
+
+VeeamNotify will only attempt to send to a notification service if the webhook begins with `https`.
+
+To enable any of the notification services, simply enter your webhook and, if using any of the `mention` options, your user information.
+
+# Example configuration
 
 __Do NOT copy/paste this example. It is invalid JSON and will not work.__
 
@@ -34,10 +40,10 @@ __Do NOT copy/paste this example. It is invalid JSON and will not work.__
         "max_age_days": 7     # Max age of log files. Set to 0 to disable log expiry.
     },
     "update": {             # Update configuration
-		"notify": true,       # If true, VeeamNotify will notify you if an update is available.
-		"auto_update": false, # DO NOT USE. If true, VeeamNotify will update itself when an update is available.
-		"auto_update_comment": "auto_update will NOT work. Leave as 'false'"
-	},
-    "thumbnail": "https://some.url/img.jpg",  # Image URL for the thumbnail shown in the report embed.
+        "notify": true,       # If true, VeeamNotify will notify you if an update is available.
+	"auto_update": false, # DO NOT USE. If true, VeeamNotify will attempt to update itself when an update is available.
+	"auto_update_comment": "auto_update will NOT work. Leave it set to false"
+    },
+    "thumbnail": "https://some.url/img.jpg",  # Image URL for the thumbnail shown in the report notification.
 }
 ```
