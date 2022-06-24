@@ -6,9 +6,9 @@ To enable any of the notification services, simply enter your webhook and, if us
 
 ## Microsoft Teams
 
-Teams requires a user's name to be specified as well as their ID (email).
+Teams requires a username to be specified as well an ID (email address).
 
-If the `user_name` field for Teams is set to `Your Name` or is blank, VeeamNotify will use your email address, sans domain (e.g. if your email is `jsmith@example.com`, your username is `jsmith`).
+If the `user_name` field for Teams is set to `Your Name` or is blank, VeeamNotify will use your email address sans domain (e.g. if your email is `jsmith@example.com`, your username is `jsmith`).
 
 If the `user_name` field is set to any other value, it will be used.
 
