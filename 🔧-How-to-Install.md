@@ -21,7 +21,7 @@ Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManage
 ```
 
 ## Option 2
-1. Download [Installer.ps1](Installer.ps1).
+1. Download [Installer.ps1](/tigattack/VeeamNotify/blob/main/Installer.ps1).
 2. Open PowerShell (as Administrator) on your Veeam server.
 3. Run the following commands:
 ```powershell
