@@ -4,3 +4,6 @@ Welcome to the VeeamNotify wiki!
 * [⚙️ Configuration Options](./%E2%9A%99%EF%B8%8F-Configuration-Options)
 * [💬 Service Setup](./%F0%9F%92%AC-Service-Setup)
   * [Discord](./Discord)
+  * [Slack](./Slack)
+  * [Teams](./Teams)
+
