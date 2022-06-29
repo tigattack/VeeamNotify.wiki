@@ -18,4 +18,18 @@ Now give it a name, upload an image for the avatar if you'd like, and then, most
 
 If you'd like to use the avatar that I used, [here it is.](https://raw.githubusercontent.com/tigattack/VeeamNotify/master/asset/thumb01.png)
 
-Now paste the webhook into the relevant field in your VeeamNotify `conf.json`, and enjoy your notificiations!
+Now paste the webhook into the relevant field in your VeeamNotify `conf.json`, and enjoy your notifications!
+
+# Retrieving your Discord user ID
+
+If you wish to be notified when jobs finish in a warning or failed state (see [⚙️ Configuration Options](./%E2%9A%99%EF%B8%8F-Configuration-Options)), you will need your user ID.
+
+Firstly, open Discord's settings and select the "Advanced" section. Here, you will need to enable "Developer Mode".
+
+<img width="600" alt="image" src="https://user-images.githubusercontent.com/10629864/176325573-f5bfb7d8-212a-49ba-b67c-fde8148cf61f.png">
+
+Now find yourself in the member list of any server you're in, right click your username, and click "Copy ID".
+
+<img width="290" alt="image" src="https://user-images.githubusercontent.com/10629864/176325778-dd170197-ffab-4841-a3ad-cc3afc994e3a.png">
+
+Now paste your ID into the relevant field in your VeeamNotify `conf.json`, and enjoy your notifications!
