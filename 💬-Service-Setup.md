@@ -1,0 +1,1 @@
+This section contains instructions for setting up supported notification services to accept messages from VeeamNotify.
