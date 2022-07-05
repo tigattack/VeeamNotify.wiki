@@ -35,4 +35,4 @@ C:\path\to\Installer.ps1
 
 ## Option 3
 
-~~Follow the [setup instructions](https://blog.tiga.tech/veeamnotify/) on my blog.~~
+Follow the [manual install instructions](https://blog.tiga.tech/veeamnotify/) on my blog.
