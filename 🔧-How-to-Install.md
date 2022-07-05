@@ -35,8 +35,4 @@ C:\path\to\Installer.ps1
 
 ## Option 3
 
-~~Follow the [setup instructions](https://blog.tiga.tech/veeam-b-r-notifications-in-discord/).~~
-
-At time of writing, the manual setup instructions are out of date. Large parts of it are still valid, but some adaptions will be necessary if you wish to follow it.
-
-I will update it ASAP.
+~~Follow the [setup instructions](https://blog.tiga.tech/veeamnotify/) on my blog.~~
