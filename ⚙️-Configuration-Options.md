@@ -4,7 +4,7 @@ VeeamNotify will only attempt to send to a notification service if the webhook b
 
 To enable any of the notification services, simply enter your webhook and, if using any of the `mention` options, your user information.
 
-## Microsoft Teams
+### Note: Microsoft Teams
 
 Teams requires a username to be specified as well an ID (email address).
 
