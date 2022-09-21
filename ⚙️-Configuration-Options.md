@@ -21,16 +21,16 @@ __Do NOT copy/paste this example. It is invalid JSON and will not work.__
     "services": {                       # Service definitions.
         "discord": {                      # Discord service.
             "webhook": "DiscordWebhook",    # Discord webhook.
-            "user_id": "123456789"          # Discord user id. Required only if any of the mention conditions are true.
+            "user_id": "123456789"          # Discord user id. Required when mentions enabled below.
         },
         "slack": {                        # Slack service.
             "webhook": "SlackWebhook",      # Slack webhook.
-            "user_id": "A1B2C3D4E5"         # Slack user id. Required only if any of the mention conditions are true.
+            "user_id": "A1B2C3D4E5"         # Slack user id. Required when mentions enabled below.
         },
         "teams": {                        # Teams service.
             "webhook": "TeamsWebhook",      # Teams webhook.
-            "user_id": "user@domain.tld",   # Teams user id. Required only if any of the mention conditions are true.
-            "user_name": "Your Name"        # Teams user name. Required only if any of the mention conditions are true.
+            "user_id": "user@domain.tld",   # Teams user id. Required when mentions enabled below.
+            "user_name": "Your Name"        # Teams user name. Optional, will be auto-generated if mentions enabled below.
         }
     },
     "mentions": {           # Mention definitions. These options depend on the user_id (and user_name if Teams) values above.
