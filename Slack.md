@@ -35,3 +35,15 @@ oauth_config:
   scopes:
     bot: [incoming-webhook]
 ```
+
+# Retrieving your Slack user ID
+
+If you wish to be notified when jobs finish in a warning or failed state (see [⚙️ Configuration Options](./%E2%9A%99%EF%B8%8F-Configuration-Options)), you will need your user ID.
+
+1. Click on the user's name/icon in Slack.
+2. In the profile sidebar that opens, click the menu button.
+3. Select "Copy Member ID".
+
+![image](https://user-images.githubusercontent.com/10629864/203807872-ee256f07-4e34-4588-98b3-8dffd536005c.png)
+
+Now paste your ID into the relevant field in your VeeamNotify `conf.json`, and enjoy your notifications!
