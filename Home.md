@@ -6,4 +6,5 @@ Welcome to the VeeamNotify wiki!
   * [Discord](./Discord)
   * [Slack](./Slack)
   * [Teams](./Teams)
+  * [Telegram](./Telegram)
 
