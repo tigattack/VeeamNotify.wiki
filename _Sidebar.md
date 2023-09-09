@@ -5,4 +5,4 @@
   * [Discord](./Discord)
   * [Slack](./Slack)
   * [Teams](./Teams)
-
+  * [Telegram](./Telegram)
